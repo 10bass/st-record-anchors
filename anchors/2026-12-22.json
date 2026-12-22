@@ -1,0 +1,405 @@
+{
+  "anchor": {
+    "day": "2026-12-22",
+    "path": "anchors/2026-12-22.json"
+  },
+  "broken_count": 0,
+  "generated_at": "2026-12-22T23:37:16.025Z",
+  "manifest_hash": "55ac6b9b06f5291b6efc7c396d4e52b2a00c9adf1c4a7b31623ce31771c3d4bb",
+  "schema_version": 1,
+  "session_count": 39,
+  "sessions": [
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 6,
+      "hashes": null,
+      "head_hash": "ebb65ed28418126bc406bcbbefcc3bf03d5b66f2b6b63966ceb1aff296ceaf9b",
+      "head_seq": 6,
+      "session_id": "6b0466fbc5f3b983b62798e6",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 2,
+      "hashes": null,
+      "head_hash": "d131e2d8f34e1481466207d00e78a2227e31b9847abef08be4ad9e89b708e711",
+      "head_seq": 2,
+      "session_id": "6b046d654c98e915caec969e",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 18,
+      "hashes": null,
+      "head_hash": "96fbb37d38a52552b7e1f99d8fc2fe3d2075557d396d8196890f16384efa72f9",
+      "head_seq": 18,
+      "session_id": "6b0490489cb2efbe919eafc8",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 8,
+      "hashes": null,
+      "head_hash": "8835f68f2331adc0342a83e6a136b2b11d64a93bd2715e24093d32550d21c04f",
+      "head_seq": 8,
+      "session_id": "6b0491b4f960bc03ad301209",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 15,
+      "hashes": null,
+      "head_hash": "09ee0b4b247e4550bcefea3aaeca489a12207ec5e89e27032c18056a2a73c6da",
+      "head_seq": 15,
+      "session_id": "6b049de90979116b8cda5a10",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 22,
+      "hashes": null,
+      "head_hash": "0666f8f9692c9ac6ff2cb277736c243171ca3452a7f213af2942b939768d19fa",
+      "head_seq": 22,
+      "session_id": "6b04af889c2adc92c0326001",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 2,
+      "hashes": null,
+      "head_hash": "307b0e3e83918734a56da921e6ef6957b6d9e9cda868edd5d0ba5a2f7983b27c",
+      "head_seq": 2,
+      "session_id": "6b056c42c0b4fa802961b5cc",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 3,
+      "hashes": null,
+      "head_hash": "e144c2455a95441e942cb5a0ccabf32159616bf2d9e2a45ed0ed0cf6077a5099",
+      "head_seq": 3,
+      "session_id": "6b05742f5350cb16e9f76a64",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 22,
+      "hashes": null,
+      "head_hash": "abc68cf47461e11c492659074ce06875ad28045119d83a300a66e3ebb6bacf1c",
+      "head_seq": 22,
+      "session_id": "6b0581f1d4061fac97e11fff",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 3,
+      "hashes": null,
+      "head_hash": "67425f55b36e6bcc46531be46793485517382a85a6a6228c908b2c529813cedc",
+      "head_seq": 3,
+      "session_id": "6b0589e63f7e42ba7305baf9",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 3,
+      "hashes": null,
+      "head_hash": "65be6e6820191c15f975d804bc02f5dbe67526e691111e6e0fe94a579ffd9982",
+      "head_seq": 3,
+      "session_id": "6b058b327b891bdfe980a57b",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 8,
+      "hashes": null,
+      "head_hash": "53445d832cc93e269bdefe32e08702cca46c89f5639c2b7b951795ce3160f442",
+      "head_seq": 8,
+      "session_id": "6b058e794a158e3d0ae3162b",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 18,
+      "hashes": null,
+      "head_hash": "574a909428c769474c52a2af123a2185dca8bdede343c7972efc2467a71cee7d",
+      "head_seq": 18,
+      "session_id": "6b058f083340612d454f22f5",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 21,
+      "hashes": null,
+      "head_hash": "3425b83b644d5bde53fe6977b6f8e92ee4c85b9f8323671d230748c8f5f3f100",
+      "head_seq": 21,
+      "session_id": "6b08a823e7f8d6018b71c193",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 19,
+      "hashes": null,
+      "head_hash": "62d4ea9b5cd96fcec37979bd461d9dc750b67ea99bb16b1435672a256f24a863",
+      "head_seq": 19,
+      "session_id": "6b1c29c74f8be7f89f8457dd",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 20,
+      "hashes": null,
+      "head_hash": "10079924a7da84d51252ba3a167f1770fb0cb2e38214021f927b43314aa3cb6a",
+      "head_seq": 20,
+      "session_id": "6b1c5d0281d20e8a2970a4c4",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 20,
+      "hashes": null,
+      "head_hash": "d959bbba45f971c8d962472d003e0f53897c265ee1f52551a55625caf06684db",
+      "head_seq": 20,
+      "session_id": "6b1d2b6141ff818769afa187",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 23,
+      "hashes": null,
+      "head_hash": "27cea1e28a3110974cfe4d145b8114a478bb3f01e5b988cb09f1c38693b05d34",
+      "head_seq": 23,
+      "session_id": "6b1d43e45b00ce7bf7ea46b4",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 21,
+      "hashes": null,
+      "head_hash": "6e1ba29d92e93bcfb6bcc0970dea103d091c292474bf03b80985a60dd7da0031",
+      "head_seq": 21,
+      "session_id": "6b1d47f67543151ee432c2c0",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 11,
+      "hashes": null,
+      "head_hash": "d58cb8ef3c5d9baeff5ccea8d970dc64e666f7d1b0db367b803af194a24bf0df",
+      "head_seq": 11,
+      "session_id": "6b1d6982c3d7ad41c14e68fc",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 19,
+      "hashes": null,
+      "head_hash": "5d263cbf6670d9e354d7833b77934273d6bce2104038472a7b40aedb98d9b488",
+      "head_seq": 19,
+      "session_id": "6b1daa6d3502a167c1f87a8f",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 19,
+      "hashes": null,
+      "head_hash": "19fa9964f0ef0b93f4390e1e9f110733ea08b54300eb87e7a657b13a866aaabc",
+      "head_seq": 19,
+      "session_id": "6b1dab0562546b22fd70e92b",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 20,
+      "hashes": null,
+      "head_hash": "69e4d7d9b0e6c49b18949b2a78a4c757c60c0f39fced786de6776b486a95a114",
+      "head_seq": 20,
+      "session_id": "6b1db8a44becca6050da4def",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 23,
+      "hashes": null,
+      "head_hash": "52325cc23b1cc6c208696169fb96e577b2d5a84d41aa59dea2850b2357f2bcbe",
+      "head_seq": 23,
+      "session_id": "6b1e8839e14f7fc7e3c48f7b",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 7,
+      "hashes": null,
+      "head_hash": "231cd0c2fc75dd376b30190cc8f62c9188bc6bde5f32513612b694b5bc6b14c5",
+      "head_seq": 7,
+      "session_id": "6b20272b92332b53c2c85a4d",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 7,
+      "hashes": null,
+      "head_hash": "91dd5446cb5c40148cd18bcf47396323e590c11ce2c37ba407cf8f27b2c81efe",
+      "head_seq": 7,
+      "session_id": "6b202910b076708fdcd4aaa7",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 8,
+      "hashes": null,
+      "head_hash": "aeacd88763d8bcece4c8afc7a0814a5ea6273bd38b1c6201835d399eaf5a4874",
+      "head_seq": 8,
+      "session_id": "6b2037f933c65511b0f99807",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 8,
+      "hashes": null,
+      "head_hash": "c0518d0d8b89b8c4e62172a5ba61028c6d2fdca464c8e043b73ae07b607d6410",
+      "head_seq": 8,
+      "session_id": "6b203e8a1a00331ab1dad571",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 8,
+      "hashes": null,
+      "head_hash": "33b7b8a1bdd1b9ba443ab5b12f18da138fbac70907f286a5e8d72cb59d42a0a1",
+      "head_seq": 8,
+      "session_id": "6b20547b763f235fd449ab2e",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 20,
+      "hashes": null,
+      "head_hash": "27cecbe5c85b60b4c6a6f2421300cdf3365beb51acda9cefed43a96a2cd1aa31",
+      "head_seq": 20,
+      "session_id": "6b2055f7cd8d5d3c31e7763a",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 10,
+      "hashes": null,
+      "head_hash": "5d6b09c59cb9a42b01e6195802a922d37489d390be05606d7721f5baecbbc4af",
+      "head_seq": 10,
+      "session_id": "6b205b03a78ebdaa8b27bc85",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 21,
+      "hashes": null,
+      "head_hash": "b97196d0ace8cbc3e94ba33b85355ab51302327648a06e94fba2e4e5500dd884",
+      "head_seq": 21,
+      "session_id": "6b22673290007c33a3f5a9dc",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 21,
+      "hashes": null,
+      "head_hash": "8af44d32934100433dcc147445e85550c1899a2ed8546f2939e8ff94573b98f2",
+      "head_seq": 21,
+      "session_id": "6b226a4e3057a3082f69200f",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 5,
+      "hashes": null,
+      "head_hash": "80c880ff8292042a96b4e2c249841afc82484450312b04b276d3276aa38155b6",
+      "head_seq": 5,
+      "session_id": "6b295dfbb1d54d51beb84a81",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 5,
+      "hashes": null,
+      "head_hash": "07fdaa43e550a06b64a59d85e9da435efbcc9bf6774b679a80f3ec210267adbe",
+      "head_seq": 5,
+      "session_id": "6b2980491944aede6018e9a5",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 5,
+      "hashes": null,
+      "head_hash": "e271bef203d8e64f172d997d7459fd4d823a3d70639c89e0d28837f63d660742",
+      "head_seq": 5,
+      "session_id": "6b298276c2fea73e9f1f203f",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 5,
+      "hashes": null,
+      "head_hash": "0cf38b7ba22c4c9d8c46f6b0bb50936699422ac6b96670ed9b901938535b6354",
+      "head_seq": 5,
+      "session_id": "6b2983ab2db57d7383885c22",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 5,
+      "hashes": null,
+      "head_hash": "be86cf2e63f5f9fc214aa5727167409d2420d931860d8cf718b9fb3d622ed3e5",
+      "head_seq": 5,
+      "session_id": "6b2984fb7ae5d6cd4d280cdb",
+      "verified": true
+    },
+    {
+      "break_reason": null,
+      "broken_at_seq": null,
+      "event_count": 5,
+      "hashes": null,
+      "head_hash": "892e4a8a9c6d32ef92fb5d49eb5f6b7201b273036000a326155c6e5439561f85",
+      "head_seq": 5,
+      "session_id": "6b29858fb0e1593927a7d4f5",
+      "verified": true
+    }
+  ],
+  "status": "ok",
+  "verified_count": 39
+}
